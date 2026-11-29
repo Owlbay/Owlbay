@@ -1,20 +1,20 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "joined": "2020-12",
-  "contributions": 3642,
-  "commits": 1570,
-  "merged_prs": 1702,
+  "contributions": 3666,
+  "commits": 1593,
+  "merged_prs": 1708,
   "repositories": 48,
   "followers": 53,
   "code": {
     "repos": 51,
-    "commits": 3041,
-    "lines": 2449507
+    "commits": 3061,
+    "lines": 2455225
   },
   "languages": [
     [
       "TypeScript",
-      37.6
+      37.7
     ],
     [
       "Java",
