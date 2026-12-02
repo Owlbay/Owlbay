@@ -9,7 +9,7 @@ Infrastructure engineer building full-stack AI applications and developer tools.
 - **AI developer tools** — coding agents, LLM gateways, and developer workflows.
 - **Full-stack applications** — TypeScript, React, Vue, Rust, and Go.
 - **Infrastructure & backend** — Java, Spring Boot, databases, and services.
-- **Data systems** — Kafka, Cassandra, Redis, MySQL, and data pipelines.
+- **Data systems** — Flink, Kafka, Cassandra, Redis, MySQL, and data pipelines.
 
 <details>
 <summary>Languages across my contributions</summary>
