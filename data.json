@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "joined": "2020-12",
-  "contributions": 3724,
-  "commits": 1632,
-  "merged_prs": 1730,
+  "contributions": 3753,
+  "commits": 1642,
+  "merged_prs": 1738,
   "repositories": 49,
   "followers": 53,
   "code": {
     "repos": 53,
-    "commits": 3107,
-    "lines": 2461005
+    "commits": 3120,
+    "lines": 2462714
   },
   "languages": [
     [
       "TypeScript",
-      37.7
+      37.6
     ],
     [
       "Java",
@@ -30,7 +30,7 @@
     ],
     [
       "Rust",
-      8.4
+      8.3
     ],
     [
       "Vue",
@@ -38,7 +38,7 @@
     ],
     [
       "Python",
-      2.3
+      2.4
     ],
     [
       "Other",
