@@ -4,8 +4,13 @@ Infrastructure engineer building full-stack AI applications and developer tools.
 
 [Website & notes](https://owlbay.dev) · [X](https://x.com/owlbays) · [Email](mailto:me@owlbay.dev)
 
-### Open source support
+### Open source support and community
 
+While working on open source projects, I have received some developer tooling support, and had the chance to talk with the maintainer community.
+
+- **GitHub** — invited to the GitHub Maintainer Advisory Network (Copilot Max).
+- **OpenAI** — selected twice for Codex for Open Source (ChatGPT Pro 20x).
+- **Anthropic** — selected for Claude for Open Source (Claude Max 20x).
 - **Qoder** — selected for Qoder Developer Pass (Qoder Ultra).
 
 ### What I work on
