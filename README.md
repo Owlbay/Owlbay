@@ -4,6 +4,10 @@ Infrastructure engineer building full-stack AI applications and developer tools.
 
 [Website & notes](https://owlbay.dev) · [X](https://x.com/owlbays) · [Email](mailto:me@owlbay.dev)
 
+### Open source support
+
+- **Qoder** — selected for Qoder Developer Pass (Qoder Ultra).
+
 ### What I work on
 
 - **AI developer tools** — coding agents, LLM gateways, and developer workflows.
