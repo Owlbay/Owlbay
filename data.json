@@ -1,32 +1,32 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "joined": "2020-12",
-  "contributions": 3766,
-  "commits": 1646,
-  "merged_prs": 1742,
+  "contributions": 3748,
+  "commits": 1645,
+  "merged_prs": 1753,
   "repositories": 49,
   "followers": 53,
   "code": {
     "repos": 53,
-    "commits": 3128,
-    "lines": 2463793
+    "commits": 3129,
+    "lines": 2471245
   },
   "languages": [
     [
       "TypeScript",
-      37.6
-    ],
-    [
-      "Java",
-      12.3
+      37.5
     ],
     [
       "Go",
-      12.0
+      12.3
+    ],
+    [
+      "Java",
+      12.2
     ],
     [
       "JavaScript",
-      8.6
+      8.5
     ],
     [
       "Rust",
