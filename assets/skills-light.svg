@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-label="Languages by lines added: TypeScript 37.5%, Go 12.3%, Java 12.2%, JavaScript 8.5%, Rust 8.3%, Vue 8.2%, Python 2.4%, Other 10.6%">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-label="Languages by lines added: TypeScript 37.5%, Go 12.4%, Java 12.2%, JavaScript 8.5%, Rust 8.3%, Vue 8.1%, Python 2.4%, Other 10.6%">
 <rect x="0.5" y="0.5" width="639" height="319" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
 <text x="28" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#0f172a">Languages</text>
-<text x="612" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#64748b">2026-12-07</text>
+<text x="612" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#64748b">2026-12-08</text>
 <text x="28" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#0f172a">TypeScript</text>
 <rect x="150" y="62" width="380" height="8" rx="4" fill="#f1f5f9"/>
 <rect x="150" y="62" width="142.5" height="8" rx="4" fill="#3178c6"/>
 <text x="612" y="72" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#64748b">37.5%</text>
 <text x="28" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#0f172a">Go</text>
 <rect x="150" y="91" width="380" height="8" rx="4" fill="#f1f5f9"/>
-<rect x="150" y="91" width="46.7" height="8" rx="4" fill="#00add8"/>
-<text x="612" y="101" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#64748b">12.3%</text>
+<rect x="150" y="91" width="47.1" height="8" rx="4" fill="#00add8"/>
+<text x="612" y="101" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#64748b">12.4%</text>
 <text x="28" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#0f172a">Java</text>
 <rect x="150" y="120" width="380" height="8" rx="4" fill="#f1f5f9"/>
 <rect x="150" y="120" width="46.4" height="8" rx="4" fill="#b07219"/>
@@ -24,8 +24,8 @@
 <text x="612" y="188" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#64748b">8.3%</text>
 <text x="28" y="217" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#0f172a">Vue</text>
 <rect x="150" y="207" width="380" height="8" rx="4" fill="#f1f5f9"/>
-<rect x="150" y="207" width="31.2" height="8" rx="4" fill="#41b883"/>
-<text x="612" y="217" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#64748b">8.2%</text>
+<rect x="150" y="207" width="30.8" height="8" rx="4" fill="#41b883"/>
+<text x="612" y="217" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#64748b">8.1%</text>
 <text x="28" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#0f172a">Python</text>
 <rect x="150" y="236" width="380" height="8" rx="4" fill="#f1f5f9"/>
 <rect x="150" y="236" width="9.1" height="8" rx="4" fill="#3572a5"/>
