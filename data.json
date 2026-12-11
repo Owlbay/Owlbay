@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "joined": "2020-12",
-  "contributions": 3835,
-  "commits": 1686,
-  "merged_prs": 1790,
+  "contributions": 3848,
+  "commits": 1688,
+  "merged_prs": 1837,
   "repositories": 50,
   "followers": 57,
   "code": {
     "repos": 54,
-    "commits": 3182,
-    "lines": 2513767
+    "commits": 3185,
+    "lines": 2514561
   },
   "languages": [
     [
@@ -18,7 +18,7 @@
     ],
     [
       "Go",
-      13.3
+      13.4
     ],
     [
       "Java",
