@@ -1,48 +1,48 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "joined": "2020-12",
-  "contributions": 4972,
-  "commits": 2337,
-  "merged_prs": 2071,
+  "contributions": 5227,
+  "commits": 2955,
+  "merged_prs": 2084,
   "repositories": 52,
   "followers": 58,
   "code": {
     "repos": 56,
-    "commits": 4202,
-    "lines": 2928092
+    "commits": 4439,
+    "lines": 3082119
   },
   "languages": [
     [
       "TypeScript",
-      32.4
+      30.8
     ],
     [
       "Go",
-      18.2
+      21.6
     ],
     [
       "Java",
-      10.3
-    ],
-    [
-      "JavaScript",
-      7.4
+      9.8
     ],
     [
       "Swift",
-      7.2
+      7.3
+    ],
+    [
+      "JavaScript",
+      7.0
     ],
     [
       "Rust",
-      7.1
+      6.7
     ],
     [
       "Vue",
-      6.9
+      6.5
     ],
     [
       "Other",
-      10.5
+      10.3
     ]
   ]
 }
